@@ -1,0 +1,4 @@
+import Link from "next/link";
+export default function AdminInfo() {
+ return <main className="auth-shell"><Link href="/" className="brand"><span className="brand-mark">FJ</span><span>Freelancer <b>Jakaria</b></span></Link><section className="auth-card"><div className="eyebrow">PRIVATE ADMIN AREA</div><h1>Admin setup</h1><p>This route is a setup placeholder, not a secured admin console yet. Before publishing, implement server-side role checks and protect every admin API and database operation with Supabase Row Level Security.</p><ul><li>Manage clients and invitations</li><li>Create and update projects and milestones</li><li>Upload deliverables and post updates</li><li>Record payments and issue certificates</li><li>Publish verified public statistics</li></ul><Link className="btn full" href="/">Return to public site</Link></section></main>;
+}
